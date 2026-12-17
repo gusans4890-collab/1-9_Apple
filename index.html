@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apple Park 360</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="levels" hidden></div>
+<div id="stick" hidden><i></i></div>
+<div id="labels"></div>
+
+  <header class="brand">
+    <h1>Apple Park 360</h1>
+    <p id="place">모델을 불러오는 중</p>
+  </header>
+
+  <nav class="dock" aria-label="시점 선택">
+    <div class="views" id="views"></div>
+    <div class="tools">
+      <button id="walk" aria-pressed="false">걸어 다니기</button>
+      <button id="spin" aria-pressed="true">자동 회전</button>
+      <button id="tags" aria-pressed="true">이름표</button>
+      <button id="full">전체 화면</button>
+    </div>
+  </nav>
+
+  <p class="hint" id="hint" role="status"></p>
+  <div class="load" id="load"><div class="bar"><i id="bar"></i></div><p id="loadText">0%</p></div>
+  <footer>개인 학습용 모델이며 Apple과 관련이 없습니다. 지도 데이터 © OpenStreetMap contributors (ODbL)</footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
